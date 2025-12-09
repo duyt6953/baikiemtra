@@ -1,0 +1,139 @@
+/* header.css */
+
+/* Thiết lập chung */
+body {
+    margin: 0; /* Loại bỏ lề mặc định của trình duyệt */
+    font-family: Arial, sans-serif; /* Đặt phông chữ mặc định là Arial */
+    background-color: #f8f8f8; /* Màu nền nhẹ cho toàn bộ trang */
+}
+
+/* Container chung để căn giữa nội dung */
+.container {
+    max-width: 1200px; /* Chiều rộng tối đa của nội dung */
+    margin: 0 auto; /* Căn giữa container trên trang */
+    padding: 0 20px; /* Thêm padding ngang để nội dung không bị dính vào mép màn hình trên các màn hình nhỏ hơn */
+}
+
+/* --- TOP BAR (Thanh điều hướng trên cùng) --- */
+.top-bar {
+    background-color: #0d1e2e; /* Màu nền xanh đậm cho thanh top bar */
+    color: #fff; /* Màu chữ trắng */
+    padding: 15px 0; /* Padding trên và dưới 15px */
+    font-size: 14px; /* Kích thước chữ nhỏ hơn */
+}
+.top-bar .container {
+    display: flex; /* Bật Flexbox cho container bên trong top-bar */
+    justify-content: space-between; /* Đẩy các item ra hai bên (logo, nav, nút) */
+    align-items: center; /* Căn giữa các item theo chiều dọc */
+}
+.top-bar .logo a {
+    color: #fff; /* Màu chữ trắng cho logo */
+    text-decoration: none; /* Loại bỏ gạch chân của link */
+    font-weight: bold; /* Chữ đậm */
+    font-size: 20px; /* Kích thước chữ lớn hơn cho logo */
+    letter-spacing: 1px; /* Tăng khoảng cách giữa các ký tự */
+}
+.main-nav ul {
+    list-style: none; /* Loại bỏ dấu chấm mặc định của list */
+    margin: 0; /* Loại bỏ lề mặc định của ul */
+    padding: 0; /* Loại bỏ padding mặc định của ul */
+    display: flex; /* Dùng Flexbox để đưa các mục li nằm ngang */
+}
+.main-nav ul li {
+    margin-right: 25px; /* Khoảng cách giữa các mục menu */
+}
+.main-nav ul li a {
+    color: #fff; /* Màu chữ trắng cho link */
+    text-decoration: none; /* Loại bỏ gạch chân */
+    padding: 5px 0; /* Padding trên và dưới cho khu vực click */
+    transition: color 0.3s ease; /* Hiệu ứng chuyển đổi màu chữ mượt mà trong 0.3s */
+}
+.main-nav ul li a:hover,
+.main-nav ul li a.active {
+    color: #ffc107; /* Đổi màu chữ sang vàng khi hover hoặc là link đang active */
+}
+.apply-now-btn {
+    background-color: #ffc107; /* Màu nền vàng cho nút "Apply Now" */
+    color: #333; /* Màu chữ đen */
+    padding: 10px 20px; /* Padding bên trong nút */
+    text-decoration: none; /* Loại bỏ gạch chân */
+    border-radius: 3px; /* Bo góc nhẹ */
+    font-weight: bold; /* Chữ đậm */
+    transition: background-color 0.3s ease; /* Hiệu ứng chuyển đổi màu nền mượt mà */
+}
+.apply-now-btn:hover {
+    background-color: #e0a800; /* Màu nền sẫm hơn khi rê chuột vào */
+}
+
+/* --- HERO SECTION (Khu vực banner lớn/giới thiệu chính) --- */
+.hero-section {
+    /* ĐÃ LOẠI BỎ HTTPS - Dùng ảnh nền tương đối nếu bạn có */
+    background-image: url('path/to/anhdep.jpg'); /* Đặt ảnh nền */
+    background-size: cover; /* Đảm bảo ảnh nền bao phủ toàn bộ khu vực */
+    background-position: center; /* Căn giữa ảnh nền */
+    color: #fff; /* Màu chữ trắng */
+    text-align: center; /* Căn giữa nội dung văn bản */
+    padding: 100px 0; /* Padding lớn trên và dưới */
+    position: relative; /* Đặt vị trí tương đối để overlay có thể định vị tuyệt đối so với nó (mặc dù ở đây không dùng) */
+}
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.5); /* Lớp phủ đen mờ 50% để chữ dễ đọc hơn trên ảnh nền */
+    padding: 50px 0; /* Padding trên và dưới cho lớp phủ */
+}
+.hero-section h2 {
+    font-size: 48px; /* Kích thước chữ lớn cho tiêu đề chính */
+    margin-bottom: 15px; /* Khoảng cách dưới tiêu đề */
+}
+.hero-section p {
+    font-size: 18px; /* Kích thước chữ cho đoạn văn */
+    margin-bottom: 30px; /* Khoảng cách dưới đoạn văn */
+}
+.start-course-btn {
+    background-color: #ffc107; /* Màu nền vàng cho nút chính */
+    color: #333; /* Màu chữ đen */
+    padding: 15px 30px; /* Padding lớn hơn cho nút chính */
+    text-decoration: none; /* Loại bỏ gạch chân */
+    border-radius: 5px; /* Bo góc */
+    font-size: 18px; /* Kích thước chữ lớn */
+    font-weight: bold; /* Chữ đậm */
+    transition: background-color 0.3s ease; /* Hiệu ứng chuyển đổi màu nền */
+}
+.start-course-btn:hover {
+    background-color: #e0a800; /* Màu nền sẫm hơn khi rê chuột */
+}
+
+/* --- FEATURE SECTION (Khu vực các tính năng nổi bật) --- */
+.feature-section {
+    background-color: #e6f2ff;
+    padding: 30px 0;
+    color: #333;
+    text-align: center;
+    margin-top: -50px;
+    position: relative;
+}
+
+.feature-section .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Cho phép từng ô có thể di chuyển bằng cách điều chỉnh top/left */
+.feature-card {
+    flex: 1;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+    /* 2 dòng này QUAN TRỌNG để bạn có thể chỉnh vị trí */
+    position: relative;
+    cursor: move; /* hiển thị biểu tượng kéo */
+}
+
+.feature-card:hover {
+    background-color: #f1f1f1;
+    transform: translateY(-5px);
+}
